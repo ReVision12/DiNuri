@@ -43,7 +43,7 @@
 
 ## Contact
 
-**Team DiNuri**  
+**Team ReVision**  
 📧 jjyoon012@gmail.com
 
 ---
